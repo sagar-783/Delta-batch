@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratice question2</title>
+</head>
+<body>
+    <form action="/server">
+       <label for="name">Name:</label>
+       <input type="text" id="name" name="Name">
+      <div>
+        <label for="sex">sex:</label>
+        <input type="radio" id="sex" name="m">
+        <label for="sex">Male</label>
+        <input type="radio" id="sex" name="fe">
+        <label for="sex">Female</label>
+      </div>
+     <div>
+        <label for="country">Country:</label>
+        <select name="cont" id="country">
+            <option>Select an option</option>
+            <option value="Ind">India</option>
+            <option value="pak">Pakistan</option>
+            <option value="Nep">Nepal</option>
+          </select>
+     </div>
+    <div>
+        <label for="feedback">Massage:</label>
+        <br>
+        <textarea name="feedback" id="feedback" rows="4" cols="50" ></textarea>
+    </div>
+    <input type="checkbox" id="sub" name="subscribe">
+    <label for="sub">Subscribe</label>
+    <br>
+    <button>submit</button>
+    </form>
+</body>
+</html>

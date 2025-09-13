@@ -1,0 +1,19 @@
+span{
+    display: block;
+    background-color: yellow;
+}
+h1{
+    display: inline;
+    background-color: violet;
+}
+div{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    background-color: violet;
+    margin: 9px;
+    display:inline-block;
+}
+#non{
+    display: none;
+}

@@ -1,0 +1,30 @@
+h1 {
+    text-align: center;
+    text-decoration: double blue underline;
+    letter-spacing: 10px;
+    font-size: 35px;
+    font-family: serif;
+}
+
+p {
+    text-align: justify;
+    text-decoration: none;
+    line-height: 1.5;
+    font-size: 15px;
+   
+}
+
+h3 {
+    text-align: center;
+    text-decoration: wavy black line-through;
+    font-family: fantasy;
+}
+
+h2 {
+    font-weight: 800;
+    text-decoration: dotted red overline;
+}
+
+a {
+    text-decoration: none;
+}

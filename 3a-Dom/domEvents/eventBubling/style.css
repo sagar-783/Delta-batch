@@ -1,0 +1,14 @@
+div{
+    height: 300px;
+    width: 500px;
+    background-color: violet;
+    border: 2px solid black;
+}
+
+ul{
+    background-color: aqua;
+}
+li{
+    background-color: brown;
+    color: antiquewhite;
+}

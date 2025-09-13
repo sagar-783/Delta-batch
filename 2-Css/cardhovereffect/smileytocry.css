@@ -1,0 +1,80 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.face {
+    width: 150px;
+    height: 150px;
+    background-color: yellow;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    transition: background 0.3s;
+}
+
+.eye {
+    width: 15px;
+    height: 20px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 50px;
+}
+
+.eye.left {
+    left: 40px;
+}
+
+.eye.right {
+    right: 40px;
+}
+
+.mouth {
+    width: 60px;
+    height: 30px;
+    background-color: black;
+    border-radius: 0 0 50px 50px;
+    position: absolute;
+    bottom: 40px;
+    transition: transform 0.3s;
+}
+
+/* Crying face on hover */
+.face:hover {
+    background-color: #fdd835;
+}
+
+.face:hover .mouth {
+    transform: rotate(180deg);
+    border-radius: 50px 50px 0 0;
+}
+
+.tear {
+    width: 10px;
+    height: 40px;
+    background-color: blue;
+    border-radius: 50%;
+    position: absolute;
+    top: 65px;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.tear.left {
+    left: 35px;
+}
+
+.tear.right {
+    right: 35px;
+}
+
+.face:hover .tear {
+    opacity: 1;
+}
