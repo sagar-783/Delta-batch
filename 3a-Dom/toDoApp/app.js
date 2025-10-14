@@ -17,7 +17,6 @@ btn.addEventListener("click", function () {
 ul.addEventListener("click",function(event){
     // console.dir(event.target);
     // console.log(event.target.nodeName);
-
     if(event.target.nodeName=="BUTTON"){
         let listItem= event.target.parentElement;
         listItem.remove();
